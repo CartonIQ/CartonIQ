@@ -54,14 +54,13 @@ An Android app project by Mohd Arsh
 
 Exploring ideas, building features, and developing useful mobile experiences.
 
-"🔗 VIEW CARTONIQ SOURCE CODE →" (https://github.com/veloraexplains/CartonIQ)
-
 </div>🛠️ Project Details
 
 - Platform: Android
 - Developer: Mohd Arsh
-- Repository: "veloraexplains/CartonIQ" (https://github.com/veloraexplains/CartonIQ)
-- Focus: Android application development
+- Website : cartoniq.runs-at.dev
+- Instagram : cartoniq.dev
+- Youtube: CartonIQ
 
 ---
 
