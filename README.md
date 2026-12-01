@@ -67,14 +67,6 @@ Exploring ideas, building features, and developing useful mobile experiences.
 More projects coming soon. Built with curiosity, creativity, and code.
 ---
 
-📂 Project Structure
-
-CartonIQ-Android/
-├── README.md
-├── SCREENSHOT.md
-├── 1792554606843.png
-└── file_*.png
-
 🛠️ Technology Stack
 
 - ⚛️ React
