@@ -46,22 +46,6 @@ Curiosity × Creativity × Code
 
 ---
 
-🚀 Featured Projects
-
-<div align="center">📱 CartonIQ
-
-An Android app project by Mohd Arsh
-
-Exploring ideas, building features, and developing useful mobile experiences.
-
-</div>🛠️ Project Details
-
-- Platform: Android
-- Developer: Mohd Arsh
-- Website : cartoniq.runs-at.dev
-- Instagram : cartoniq.dev
-- Youtube: CartonIQ
-
 ---
 
 More projects coming soon. Built with curiosity, creativity, and code.
