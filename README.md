@@ -1,74 +1,82 @@
 <div align="center">
-  <img src="./d47b7f0ccfdfd79d9c6f420db211b6e745e77af0cffdce41714f93e5be072b31.png" width="100%" alt="CartonIQ Banner"/>  <h1>⚡ CartonIQ</h1>
-  <h3>Mohd Arsh | Android App Developer</h3>  <p>
-    <b>BUILDING IDEAS INTO APPS.</b><br/>
-    Turning creative ideas into useful software.
-  </p>  <img src="https://img.shields.io/badge/Android-Developer-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kotlin-Learning%20%26%20Building-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Termux-Mobile%20Dev-000000?style=for-the-badge&logo=terminal&logoColor=white"/></div>---
+  <img src="assets/cartoniq-hero.jpg" alt="CartonIQ — anime-inspired hand-drawn sketch banner for Mohd Arsh" width="100%" />
+  <br />
+  <img src="assets/cartoniq-mark.svg" alt="CartonIQ mark" width="92" />
+  <h1>MOHD ARSH <sup>·</sup> CARTONIQ</h1>
+  <h3>Founder &amp; Solo Android Developer</h3>
+  <p><strong>BUILDING IDEAS INTO APPS.</strong><br />Turning practical ideas into useful software.</p>
+  <p>
+    <a href="https://cartoniq.runs-at.dev/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=071018" alt="Portfolio" /></a>
+    <a href="https://github.com/CartonIQ"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="mailto:cartoniq.business@gmail.com"><img src="https://img.shields.io/badge/CONTACT-D6A928?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email" /></a>
+  </p>
+  <img src="https://img.shields.io/badge/ANDROID-APP%20DEVELOPMENT-3DDC84?style=flat-square&logo=android&logoColor=071018" alt="Android app development" />
+  <img src="https://img.shields.io/badge/INDEPENDENT-SOLO%20BUILDER-00D9F5?style=flat-square&logo=github&logoColor=071018" alt="Independent solo builder" />
+  <img src="https://img.shields.io/badge/LEARN-BUILD-TEST-D6A928?style=flat-square" alt="Learn build test" />
+</div>
 
-👨‍💻 About Me
+<img src="assets/sketch-divider.svg" width="100%" alt="Neon divider" />
 
-Hey! I'm Mohd Arsh, the developer behind CartonIQ.
+## 01 / THE BUILDER
 
-I enjoy building Android applications, experimenting with new technologies, and turning ideas into real projects.
+Hey, I'm **Mohd Arsh**, the independent developer behind **CartonIQ**.
 
-- 📱 Exploring Android app development
-- 🛠️ Building and testing projects using Termux
-- 🤖 Exploring AI-assisted development
-- 🎨 Improving UI/UX and application design
-- 🚀 Learning by building real projects
+I enjoy taking ideas from rough concepts to working applications. My work focuses on Android apps, practical developer tools, thoughtful interfaces, and learning through real projects.
 
-⚙️ Tech Stack
+- 📱 Exploring and building Android applications.
+- 🛠️ Developing, testing, and experimenting with mobile-first tools.
+- 🤖 Exploring AI-assisted development workflows.
+- 🎨 Improving usability, interface quality, and reliability.
+- 🚀 Learning by shipping real projects and iterating on them.
 
-<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,git,github,gradle,linux" alt="Developer tools and technologies"/></div>🚀 What I'm Working On
+## 02 / THE WORK
 
-- 📦 Android applications and developer utilities
-- 🔍 APK analysis and app inspection tools
-- 🎨 Modern interfaces and better user experiences
-- 🧪 Debugging, testing, and improving app reliability
+The best way to explore my work is through the live portfolio and public repositories. I keep this section link-first so every project description stays connected to its actual source.
 
-🎯 My Mission
+<div align="center">
+  <a href="https://cartoniq.runs-at.dev/portfolio">
+    <img src="assets/portfolio-panel.svg" width="100%" alt="Explore CartonIQ portfolio" />
+  </a>
+</div>
 
-«Build useful things. Keep learning. Turn ideas into reality.»
+**Explore:** [CartonIQ Portfolio](https://cartoniq.runs-at.dev/portfolio) · [GitHub Organization](https://github.com/CartonIQ)
 
-🤝 Connect With Me
-website _ https://cartoniq.runs-at.dev
+## 03 / TOOLKIT
 
-Explore my repositories to see what I'm building.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=android,kotlin,java,gradle,git,github,linux,react,vite,tailwind" alt="Android, Kotlin, Java, Gradle, Git, GitHub, Linux, React, Vite and Tailwind CSS" />
+</div>
 
-<div align="center">CARTONIQ
-Curiosity × Creativity × Code
+<sub>Technologies represented here are drawn from the tools and technologies listed in my current profile README; the exact stack varies by project.</sub>
 
-⭐ Thanks for visiting my profile!
+## 04 / HOW I BUILD
 
+| Principle | What it means |
+|---|---|
+| **Useful over noisy** | Build around a real problem, not unnecessary features. |
+| **Learn by building** | Turn experiments into practical projects. |
+| **Iterate with care** | Test, fix, refine, and improve the experience. |
+| **Independent by design** | Take ownership of the journey from idea to release. |
+
+## 05 / CURRENT FOCUS
+
+- Building and improving Android applications.
+- Exploring packaging, calculation, and productivity-focused software.
+- Improving app interfaces and the overall user experience.
+- Learning new tools while keeping projects practical and maintainable.
+
+## 06 / CONNECT
+
+<div align="center">
+  <a href="https://cartoniq.runs-at.dev/portfolio"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=071018" alt="Open portfolio" /></a>
+  <a href="https://github.com/CartonIQ"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="mailto:cartoniq.business@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20CARTONIQ-D6A928?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email CartonIQ" /></a>
+  <p><strong>CartonIQ</strong><br />Curiosity × Creativity × Code</p>
+  <sub>Thanks for visiting. Keep building. Keep learning.</sub>
 </div>
 
 ---
 
----
-
-More projects coming soon. Built with curiosity, creativity, and code.
----
-
-🛠️ Technology Stack
-
-- ⚛️ React
-- ⚡ Vite
-- 🎨 Tailwind CSS
-- 📱 Capacitor
-- 🤖 Android native integration
-
-📌 Project Status
-
-CartonIQ is an ongoing project focused on carton packaging calculations, box design, costing, quotations, and order management.
-
-🔒 Copyright & License
-
-Copyright (c) 2024 Velora Explains (CartonIQ). All Rights Reserved.
-
-Unauthorized copying, modification, redistribution, republishing, or commercial use is prohibited without permission from the copyright holder.
-
----
-
-<p align="center">Made with ❤️ for the packaging industry</p>
+<div align="center">
+  <sub>© 2026 CartonIQ · All rights reserved.</sub>
+</div>
