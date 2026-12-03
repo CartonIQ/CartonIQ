@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08090b"/><stop offset=".55" stop-color="#171719"/><stop offset="1" stop-color="#09090b"/></linearGradient>
+ <linearGradient id="red"><stop stop-color="#7c0010"/><stop offset=".5" stop-color="#ff2638"/><stop offset="1" stop-color="#ff6570"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="340" fill="url(#bg)"/>
+<g stroke="#ffffff" opacity=".07"><path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M100 0V340M300 0V340M500 0V340M700 0V340M900 0V340M1100 0V340"/></g>
+<path d="M0 305L450 110H790L1200 0" stroke="#ff2638" stroke-width="2" opacity=".45" fill="none"/>
+<path d="M770 0L1030 0L780 250L630 250Z" fill="#ff2638" opacity=".08"/>
+<g transform="translate(850 168)" filter="url(#glow)">
+ <path d="M-70 -90L20 -90L80 -35L80 35L20 90L-70 90L-120 40L-120 -40Z" fill="none" stroke="#d9d9dc" stroke-width="15"/>
+ <path d="M-35 -20L25 -60L78 -18L35 12L78 52L28 52L-15 12Z" fill="url(#red)"/>
+</g>
+<text x="65" y="104" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="25" letter-spacing="8">MOHD ARSH</text>
+<text x="60" y="188" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="2">CARTON<tspan fill="#ff2638">IQ</tspan></text>
+<text x="68" y="232" fill="#d7d7da" font-family="Arial,sans-serif" font-size="22" letter-spacing="6">BUILDING IDEAS INTO APPS.</text>
+<rect x="68" y="260" width="210" height="4" fill="#ff2638"><animate attributeName="width" values="40;210;40" dur="4s" repeatCount="indefinite"/></rect>
+<text x="68" y="302" fill="#9b9ba1" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">CODE · INNOVATE · BUILD · GROW</text>
+</svg>

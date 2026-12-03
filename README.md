@@ -1,82 +1,140 @@
 <div align="center">
-  <img src="assets/cartoniq-hero.jpg" alt="CartonIQ — anime-inspired hand-drawn sketch banner for Mohd Arsh" width="100%" />
-  <br />
-  <img src="assets/cartoniq-mark.svg" alt="CartonIQ mark" width="92" />
-  <h1>MOHD ARSH <sup>·</sup> CARTONIQ</h1>
-  <h3>Founder &amp; Solo Android Developer</h3>
-  <p><strong>BUILDING IDEAS INTO APPS.</strong><br />Turning practical ideas into useful software.</p>
-  <p>
-    <a href="https://cartoniq.runs-at.dev/portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=071018" alt="Portfolio" /></a>
-    <a href="https://github.com/CartonIQ"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="mailto:cartoniq.business@gmail.com"><img src="https://img.shields.io/badge/CONTACT-D6A928?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email" /></a>
-  </p>
-  <img src="https://img.shields.io/badge/ANDROID-APP%20DEVELOPMENT-3DDC84?style=flat-square&logo=android&logoColor=071018" alt="Android app development" />
-  <img src="https://img.shields.io/badge/INDEPENDENT-SOLO%20BUILDER-00D9F5?style=flat-square&logo=github&logoColor=071018" alt="Independent solo builder" />
-  <img src="https://img.shields.io/badge/LEARN-BUILD-TEST-D6A928?style=flat-square" alt="Learn build test" />
-</div>
 
-<img src="assets/sketch-divider.svg" width="100%" alt="Neon divider" />
+<img src="assets/cartoniq-hero.gif" alt="CartonIQ — Mohd Arsh" width="100%">
 
-## 01 / THE BUILDER
+# MOHD ARSH <sub>·</sub> CARTONIQ
 
-Hey, I'm **Mohd Arsh**, the independent developer behind **CartonIQ**.
+### FOUNDER · SOLO ANDROID DEVELOPER · BUILDER
 
-I enjoy taking ideas from rough concepts to working applications. My work focuses on Android apps, practical developer tools, thoughtful interfaces, and learning through real projects.
+**BUILDING IDEAS INTO APPS.**  
+Turning practical ideas into useful software.
 
-- 📱 Exploring and building Android applications.
-- 🛠️ Developing, testing, and experimenting with mobile-first tools.
-- 🤖 Exploring AI-assisted development workflows.
-- 🎨 Improving usability, interface quality, and reliability.
-- 🚀 Learning by shipping real projects and iterating on them.
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-CARTONIQ-ff2638?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cartoniq.runs-at.dev/portfolio)
+[![GitHub](https://img.shields.io/badge/GITHUB-CARTONIQ-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CartonIQ)
+[![Email](https://img.shields.io/badge/CONTACT-EMAIL-ff2638?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cartoniq.business@gmail.com)
 
-## 02 / THE WORK
-
-The best way to explore my work is through the live portfolio and public repositories. I keep this section link-first so every project description stays connected to its actual source.
-
-<div align="center">
-  <a href="https://cartoniq.runs-at.dev/portfolio">
-    <img src="assets/portfolio-panel.svg" width="100%" alt="Explore CartonIQ portfolio" />
-  </a>
-</div>
-
-**Explore:** [CartonIQ Portfolio](https://cartoniq.runs-at.dev/portfolio) · [GitHub Organization](https://github.com/CartonIQ)
-
-## 03 / TOOLKIT
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=android,kotlin,java,gradle,git,github,linux,react,vite,tailwind" alt="Android, Kotlin, Java, Gradle, Git, GitHub, Linux, React, Vite and Tailwind CSS" />
-</div>
-
-<sub>Technologies represented here are drawn from the tools and technologies listed in my current profile README; the exact stack varies by project.</sub>
-
-## 04 / HOW I BUILD
-
-| Principle | What it means |
-|---|---|
-| **Useful over noisy** | Build around a real problem, not unnecessary features. |
-| **Learn by building** | Turn experiments into practical projects. |
-| **Iterate with care** | Test, fix, refine, and improve the experience. |
-| **Independent by design** | Take ownership of the journey from idea to release. |
-
-## 05 / CURRENT FOCUS
-
-- Building and improving Android applications.
-- Exploring packaging, calculation, and productivity-focused software.
-- Improving app interfaces and the overall user experience.
-- Learning new tools while keeping projects practical and maintainable.
-
-## 06 / CONNECT
-
-<div align="center">
-  <a href="https://cartoniq.runs-at.dev/portfolio"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-00D9F5?style=for-the-badge&logo=googlechrome&logoColor=071018" alt="Open portfolio" /></a>
-  <a href="https://github.com/CartonIQ"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="mailto:cartoniq.business@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20CARTONIQ-D6A928?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email CartonIQ" /></a>
-  <p><strong>CartonIQ</strong><br />Curiosity × Creativity × Code</p>
-  <sub>Thanks for visiting. Keep building. Keep learning.</sub>
 </div>
 
 ---
 
+## `01 / THE BUILDER`
+
+Hey, I'm **Mohd Arsh**, the independent developer behind **CartonIQ**.
+
+I take ideas from rough concepts to working applications. My work moves across Android apps, practical developer tools, offline AI experiments, productivity software, and thoughtful user experiences.
+
+- 📱 Building Android applications designed around real use cases.
+- 🧠 Exploring offline AI and privacy-focused experiences.
+- 🛠️ Creating practical tools that make everyday workflows easier.
+- 🎨 Refining interfaces, usability, and product presentation.
+- 🚀 Learning by building, testing, shipping, and improving.
+
+> **My approach:** Start with a real problem. Build a useful solution. Keep making it better.
+
+## `02 / WHAT I BUILD`
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 📱 ANDROID
+Native applications, utilities, productivity tools and polished mobile experiences.
+
+</td>
+<td width="33%" align="center">
+
+### 🤖 OFFLINE AI
+On-device AI experiments focused on local models, privacy and user control.
+
+</td>
+<td width="33%" align="center">
+
+### ⚙️ DEVELOPER TOOLS
+Practical tools, calculators, workflow helpers and experiments for creators.
+
+</td>
+</tr>
+</table>
+
+## `03 / SELECTED PROJECTS`
+
+| Project | What it does | Explore |
+|:--|:--|:--:|
+| **CartonIQ** | Corrugated packaging calculations, quotations and workflow tools | [Repository](https://github.com/CartonIQ/CartonIQ-Android) |
+| **ArshX Offline AI** | Private, on-device AI assistant | [Repository](https://github.com/orgs/CartonIQ/repositories) |
+| **PDF Studio** | PDF productivity and document tools | [Repository](https://github.com/CartonIQ/PDF-Studio) |
+| **StealthText** | Privacy-focused text utility | [Repository](https://github.com/orgs/CartonIQ/repositories) |
+| **Pulse** | Health-inspired utility interface experiment | [Repository](https://github.com/CartonIQ/Pulse) |
+| **SenseGuide** | Smart guidance utility | [Repository](https://github.com/orgs/CartonIQ/repositories) |
+| **VoxMorph** | Voice transformation project | [Repository](https://github.com/CartonIQ/VoxMorph) |
+| **Echo** | Audio-focused utility project | [Repository](https://github.com/CartonIQ/Echo) |
+| **ScanGenius** | Scanning and document utility | [Repository](https://github.com/CartonIQ/ScanGenius) |
+| **AgeWish** | Greeting and occasion utility | [Repository](https://github.com/CartonIQ/AgeWish) |
+| **MyHand** | Android utility project | [Repository](https://github.com/CartonIQ/MyHand) |
+| **NetMapper** | Network mapping utility | [Repository](https://github.com/CartonIQ/NetMapper) |
+
 <div align="center">
-  <sub>© 2026 CartonIQ · All rights reserved.</sub>
+
+[ **EXPLORE ALL PROJECTS →**](https://github.com/orgs/CartonIQ/repositories)
+
+</div>
+
+## `04 / TECH STACK`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,git,github,python,js,html,css,linux&theme=dark&perline=6" alt="Technology stack">
+
+</div>
+
+**Core focus:** Kotlin · Jetpack Compose · Android · Material 3 · Room · WorkManager · Gradle  
+**Also exploring:** Python · JavaScript · Web technologies · Local AI · llama.cpp
+
+## `05 / GITHUB SIGNAL`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=CartonIQ&show_icons=true&hide_border=true&bg_color=0b0b0d&title_color=ff2638&icon_color=ff2638&text_color=f2f2f2&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CartonIQ&layout=compact&hide_border=true&bg_color=0b0b0d&title_color=ff2638&text_color=f2f2f2" alt="Top languages">
+
+<img src="https://streak-stats.demolab.com?user=CartonIQ&hide_border=true&background=0B0B0D&ring=FF2638&fire=FF2638&currStreakLabel=FF2638&sideLabels=F2F2F2&currStreakNum=F2F2F2&sideNums=F2F2F2&dates=999999" alt="GitHub contribution streak">
+
+<img src="https://github-profile-trophy.vercel.app/?username=CartonIQ&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies">
+
+</div>
+
+## `06 / HOW I BUILD`
+
+| Principle | Meaning |
+|:--|:--|
+| **Useful over noisy** | Solve a real problem instead of adding features for decoration. |
+| **Learn by building** | Turn experiments into practical projects. |
+| **Iterate with care** | Test, fix, refine, and improve the experience. |
+| **Independent by design** | Take ownership from the first idea to the release. |
+| **Privacy matters** | Prefer transparent, user-respecting product decisions. |
+
+## `07 / CURRENT TRANSMISSION`
+
+- Building and improving Android applications.
+- Exploring offline AI and on-device model experiences.
+- Developing packaging, calculation, and productivity-focused software.
+- Improving app interfaces, reliability, and documentation.
+- Learning new tools while keeping projects practical and maintainable.
+
+## `08 / CONNECT`
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/WEBSITE-cartoniq.runs--at.dev-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cartoniq.runs-at.dev/portfolio)
+[![GitHub](https://img.shields.io/badge/GITHUB-CartonIQ-111111?style=flat-square&logo=github)](https://github.com/CartonIQ)
+[![Email](https://img.shields.io/badge/EMAIL-cartoniq.business%40gmail.com-111111?style=flat-square&logo=gmail)](mailto:cartoniq.business@gmail.com)
+
+**Curiosity × Creativity × Code**
+
+*Thanks for visiting. Keep building. Keep learning.*
+
+<img src="assets/cartoniq-footer.svg" alt="CartonIQ footer" width="100%">
+
+<sub>© 2026 CARTONIQ · MOHD ARSH · BUILDING IDEAS INTO APPS.</sub>
+
 </div>
