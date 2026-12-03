@@ -1,140 +1,273 @@
 <div align="center">
 
-<img src="assets/cartoniq-hero.gif" alt="CartonIQ — Mohd Arsh" width="100%">
+<img src="assets/hero/hero.svg" width="100%" alt="CARTONIQ — Building ideas into apps.">
 
-# MOHD ARSH <sub>·</sub> CARTONIQ
+**INDEPENDENT DEVELOPMENT. PRACTICAL INNOVATION. CONTINUOUS EVOLUTION.**
 
-### FOUNDER · SOLO ANDROID DEVELOPER · BUILDER
+<img src="assets/hero/typing.svg" width="86%" alt="Android Developer · App Builder · Offline AI Explorer · Product Creator · Founder of CartonIQ">
 
-**BUILDING IDEAS INTO APPS.**  
-Turning practical ideas into useful software.
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-CARTONIQ-ff2638?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cartoniq.runs-at.dev/portfolio)
-[![GitHub](https://img.shields.io/badge/GITHUB-CARTONIQ-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CartonIQ)
-[![Email](https://img.shields.io/badge/CONTACT-EMAIL-ff2638?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cartoniq.business@gmail.com)
+[**PORTFOLIO**](https://cartoniq.runs-at.dev/portfolio) &nbsp;·&nbsp; [**GITHUB**](https://github.com/CartonIQ) &nbsp;·&nbsp; [**EMAIL**](mailto:cartoniq.business@gmail.com)
 
 </div>
 
----
+<img src="assets/animations/divider.svg" width="100%" alt="">
 
-## `01 / THE BUILDER`
+<img src="assets/branding/section-builder.svg" width="100%" alt="The Builder">
 
-Hey, I'm **Mohd Arsh**, the independent developer behind **CartonIQ**.
+<div align="center">
 
-I take ideas from rough concepts to working applications. My work moves across Android apps, practical developer tools, offline AI experiments, productivity software, and thoughtful user experiences.
+<img src="assets/hero/terminal.svg" width="92%" alt="Terminal: Mohd Arsh, founder of CartonIQ, independent Android developer">
 
-- 📱 Building Android applications designed around real use cases.
-- 🧠 Exploring offline AI and privacy-focused experiences.
-- 🛠️ Creating practical tools that make everyday workflows easier.
-- 🎨 Refining interfaces, usability, and product presentation.
-- 🚀 Learning by building, testing, shipping, and improving.
+<br>
 
-> **My approach:** Start with a real problem. Build a useful solution. Keep making it better.
+<img src="assets/animations/emblem-loop.gif" width="240" alt="CartonIQ emblem">
 
-## `02 / WHAT I BUILD`
+</div>
+
+I'm **Mohd Arsh**, founder of **CartonIQ** and an independent Android developer.
+
+I build practical applications, developer utilities, offline AI experiments and productivity-focused software. I enjoy learning new technologies, solving real problems and turning ideas into working products.
+
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-universe.svg" width="100%" alt="Project Universe">
+
+<div align="center">
 
 <table>
 <tr>
-<td width="33%" align="center">
-
-### 📱 ANDROID
-Native applications, utilities, productivity tools and polished mobile experiences.
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/CartonIQ-Android"><img src="assets/projects/cartoniq.svg" width="100%" alt="CARTONIQ — BUSINESS · PACKAGING"></a>
+<br>
+<sub>Corrugated packaging calculator and box designer for Android.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/CartonIQ-Android"><b>View repository →</b></a></sub>
+<br><br>
 </td>
-<td width="33%" align="center">
-
-### 🤖 OFFLINE AI
-On-device AI experiments focused on local models, privacy and user control.
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/ArshX"><img src="assets/projects/arshx.svg" width="100%" alt="ARSHX — OFFLINE AI"></a>
+<br>
+<sub>Private on-device AI assistant for Android. Runs GGUF models locally through llama.cpp, with no cloud AI.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/ArshX"><b>View repository →</b></a></sub>
+<br><br>
 </td>
-<td width="33%" align="center">
-
-### ⚙️ DEVELOPER TOOLS
-Practical tools, calculators, workflow helpers and experiments for creators.
-
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/PDF-Studio"><img src="assets/projects/pdf.svg" width="100%" alt="PDF ATELIER — DOCUMENT TOOLS"></a>
+<br>
+<sub>Convert, merge, split, sign and compress PDFs, fully offline. (Repository name: PDF-Studio.)</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/PDF-Studio"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/StealthText"><img src="assets/projects/stealth.svg" width="100%" alt="STEALTHTEXT — PRIVACY · SECURITY"></a>
+<br>
+<sub>Hide encrypted text, files and voice notes inside ordinary photos. Offline steganography.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/StealthText"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/Pulse"><img src="assets/projects/pulse.svg" width="100%" alt="PULSE — SENSORS · UTILITY"></a>
+<br>
+<sub>Hardware sensor toolbox: metal detector, vibration meter, light meter and more.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/Pulse"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ?tab=repositories"><img src="assets/projects/senseguide.svg" width="100%" alt="SENSEGUIDE — GUIDANCE UTILITY"></a>
+<br>
+<sub>Smart guidance utility. Source is not public yet, so no further details are published.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ?tab=repositories"><b>Browse all repositories →</b></a></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/VoxMorph"><img src="assets/projects/voxmorph.svg" width="100%" alt="VOXMORPH — AUDIO · VOICE"></a>
+<br>
+<sub>30-voice changer and text-to-speech app built around a PSOLA audio engine.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/VoxMorph"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/Echo"><img src="assets/projects/echo.svg" width="100%" alt="ECHO — AUDIO · UTILITY"></a>
+<br>
+<sub>Live audio amplifier and spy mic with real-time audio processing.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/Echo"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/ScanGenius"><img src="assets/projects/scangenius.svg" width="100%" alt="SCANGENIUS — SCANNER · UTILITY"></a>
+<br>
+<sub>QR and barcode scanner with generator and history.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/ScanGenius"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/AgeWish"><img src="assets/projects/agewish.svg" width="100%" alt="AGEWISH — LIFESTYLE · UTILITY"></a>
+<br>
+<sub>Age calculator with birthday wishes and PDF reports.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/AgeWish"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/MyHand"><img src="assets/projects/myhand.svg" width="100%" alt="MYHAND — TYPOGRAPHY · CREATIVE"></a>
+<br>
+<sub>Turns your handwriting into a custom font you can type with anywhere. Fully offline.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/MyHand"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/NetMapper"><img src="assets/projects/netmapper.svg" width="100%" alt="NETMAPPER — NETWORK · TOOLKIT"></a>
+<br>
+<sub>Wi-Fi heatmap and network toolkit using WifiManager and TelephonyManager.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/NetMapper"><b>View repository →</b></a></sub>
+<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ?tab=repositories"><img src="assets/projects/corrugo.svg" width="100%" alt="CORRUGO — UNLISTED PROJECT"></a>
+<br>
+<sub>Source is not public yet, so no further details are published.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ?tab=repositories"><b>Browse all repositories →</b></a></sub>
+<br><br>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/CartonIQ/ARSHX-Workstation"><img src="assets/projects/workstation.svg" width="100%" alt="ARSHX WORKSTATION — DEVELOPER TOOLS"></a>
+<br>
+<sub>Mobile IDE for Android, web and AI projects: code editor, terminal and developer toolkit.</sub>
+<br>
+<sub><a href="https://github.com/CartonIQ/ARSHX-Workstation"><b>View repository →</b></a></sub>
+<br><br>
 </td>
 </tr>
 </table>
 
-## `03 / SELECTED PROJECTS`
+<sub>Repositories marked <b>NO PUBLIC REPO YET</b> are not public, so nothing further is claimed about them.</sub>
 
-| Project | What it does | Explore |
-|:--|:--|:--:|
-| **CartonIQ** | Corrugated packaging calculations, quotations and workflow tools | [Repository](https://github.com/CartonIQ/CartonIQ-Android) |
-| **ArshX Offline AI** | Private, on-device AI assistant | [Repository](https://github.com/orgs/CartonIQ/repositories) |
-| **PDF Studio** | PDF productivity and document tools | [Repository](https://github.com/CartonIQ/PDF-Studio) |
-| **StealthText** | Privacy-focused text utility | [Repository](https://github.com/orgs/CartonIQ/repositories) |
-| **Pulse** | Health-inspired utility interface experiment | [Repository](https://github.com/CartonIQ/Pulse) |
-| **SenseGuide** | Smart guidance utility | [Repository](https://github.com/orgs/CartonIQ/repositories) |
-| **VoxMorph** | Voice transformation project | [Repository](https://github.com/CartonIQ/VoxMorph) |
-| **Echo** | Audio-focused utility project | [Repository](https://github.com/CartonIQ/Echo) |
-| **ScanGenius** | Scanning and document utility | [Repository](https://github.com/CartonIQ/ScanGenius) |
-| **AgeWish** | Greeting and occasion utility | [Repository](https://github.com/CartonIQ/AgeWish) |
-| **MyHand** | Android utility project | [Repository](https://github.com/CartonIQ/MyHand) |
-| **NetMapper** | Network mapping utility | [Repository](https://github.com/CartonIQ/NetMapper) |
-
-<div align="center">
-
-[ **EXPLORE ALL PROJECTS →**](https://github.com/orgs/CartonIQ/repositories)
+**[EXPLORE ALL REPOSITORIES →](https://github.com/CartonIQ?tab=repositories)**
 
 </div>
 
-## `04 / TECH STACK`
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-tech.svg" width="100%" alt="Technology Command Centre">
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,git,github,python,js,html,css,linux&theme=dark&perline=6" alt="Technology stack">
+<img src="assets/technology/stack.svg" width="100%" alt="Kotlin, Java, Android, Jetpack Compose, Material 3, Gradle, Git, GitHub, Python, JavaScript, Linux, Termux">
 
 </div>
 
-**Core focus:** Kotlin · Jetpack Compose · Android · Material 3 · Room · WorkManager · Gradle  
-**Also exploring:** Python · JavaScript · Web technologies · Local AI · llama.cpp
+**Also used across my repositories:** C++ · llama.cpp · Room · WorkManager · TypeScript
 
-## `05 / GITHUB SIGNAL`
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-activity.svg" width="100%" alt="GitHub Activity">
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CartonIQ&show_icons=true&hide_border=true&bg_color=0b0b0d&title_color=ff2638&icon_color=ff2638&text_color=f2f2f2&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CartonIQ&layout=compact&hide_border=true&bg_color=0b0b0d&title_color=ff2638&text_color=f2f2f2" alt="Top languages">
+<img src="https://github-readme-stats.vercel.app/api?username=CartonIQ&show_icons=true&rank_icon=github&ring_color=FF2638&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="GitHub statistics">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CartonIQ&layout=compact&langs_count=8&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="Most used languages">
 
-<img src="https://streak-stats.demolab.com?user=CartonIQ&hide_border=true&background=0B0B0D&ring=FF2638&fire=FF2638&currStreakLabel=FF2638&sideLabels=F2F2F2&currStreakNum=F2F2F2&sideNums=F2F2F2&dates=999999" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=CartonIQ&hide_border=true&background=101014&ring=FF2638&fire=FF2638&currStreakLabel=FF2638&sideLabels=C9CCD3&currStreakNum=F4F4F6&sideNums=F4F4F6&dates=6B6E76" width="98%" alt="Contribution streak">
 
-<img src="https://github-profile-trophy.vercel.app/?username=CartonIQ&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CartonIQ&bg_color=050505&color=C9CCD3&line=FF2638&point=F4F4F6&area=true&area_color=FF2638&hide_border=true&title_color=FF2638" width="100%" alt="Contribution graph">
+
+<a href="https://github.com/CartonIQ/ArshX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=ArshX&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="ArshX"></a><a href="https://github.com/CartonIQ/ARSHX-Workstation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=ARSHX-Workstation&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="ARSHX-Workstation"></a><a href="https://github.com/CartonIQ/StealthText"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=StealthText&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="StealthText"></a><a href="https://github.com/CartonIQ/NetMapper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=NetMapper&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="NetMapper"></a>
+
+<img src="https://github-profile-trophy.vercel.app/?username=CartonIQ&theme=darkhub&no-frame=true&no-bg=true&row=1&margin-w=10" width="100%" alt="GitHub trophies">
+
+<sub>Live data from public third-party services. Nothing here is hand-written or estimated.</sub>
 
 </div>
 
-## `06 / HOW I BUILD`
+<img src="assets/animations/divider.svg" width="100%" alt="">
 
-| Principle | Meaning |
+<img src="assets/branding/section-workspace.svg" width="100%" alt="The Digital Workspace">
+
+<div align="center">
+
+<img src="assets/animations/workspace.svg" width="100%" alt="A phone running Termux, Gradle and Git">
+
+</div>
+
+A phone-first workflow: Termux for the shell, Gradle for Android builds, Git for version control, and real devices for testing.
+
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-architecture.svg" width="100%" alt="Project Architecture">
+
+<div align="center">
+
+<img src="assets/animations/architecture.svg" width="86%" alt="Interface, local data, device services and on-device AI layers">
+
+</div>
+
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-philosophy.svg" width="100%" alt="Development Philosophy">
+
+| | |
 |:--|:--|
 | **Useful over noisy** | Solve a real problem instead of adding features for decoration. |
 | **Learn by building** | Turn experiments into practical projects. |
-| **Iterate with care** | Test, fix, refine, and improve the experience. |
-| **Independent by design** | Take ownership from the first idea to the release. |
+| **Iterate with care** | Test, fix, refine and improve the experience. |
+| **Independent by design** | Own the work from the first idea to the release. |
 | **Privacy matters** | Prefer transparent, user-respecting product decisions. |
 
-## `07 / CURRENT TRANSMISSION`
+<img src="assets/animations/divider.svg" width="100%" alt="">
 
-- Building and improving Android applications.
-- Exploring offline AI and on-device model experiences.
-- Developing packaging, calculation, and productivity-focused software.
-- Improving app interfaces, reliability, and documentation.
-- Learning new tools while keeping projects practical and maintainable.
+<img src="assets/branding/section-experiments.svg" width="100%" alt="Current Experiments">
 
-## `08 / CONNECT`
+- **On-device AI:** [ArshX](https://github.com/CartonIQ/ArshX) runs GGUF models locally through llama.cpp.
+- **Mobile IDE:** [ARSHX Workstation](https://github.com/CartonIQ/ARSHX-Workstation) brings an editor, terminal and toolkit to Android.
+- **Offline mesh chat:** [TalkMesh](https://github.com/CartonIQ/TalkMesh) explores serverless, encrypted peer-to-peer messaging.
+- **Data over sound:** [SilentSignal](https://github.com/CartonIQ/SilentSignal) transfers data between phones without internet.
+- **Acoustic scanning:** [KnockLens](https://github.com/CartonIQ/KnockLens) uses the phone microphone as a sonic scanner.
+
+<img src="assets/animations/divider.svg" width="100%" alt="">
+
+<img src="assets/branding/section-timeline.svg" width="100%" alt="Building Timeline">
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/WEBSITE-cartoniq.runs--at.dev-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://cartoniq.runs-at.dev/portfolio)
-[![GitHub](https://img.shields.io/badge/GITHUB-CartonIQ-111111?style=flat-square&logo=github)](https://github.com/CartonIQ)
-[![Email](https://img.shields.io/badge/EMAIL-cartoniq.business%40gmail.com-111111?style=flat-square&logo=gmail)](mailto:cartoniq.business@gmail.com)
+<img src="assets/animations/timeline.svg" width="86%" alt="Idea, prototype, build, test, refine">
 
-**Curiosity × Creativity × Code**
+</div>
 
-*Thanks for visiting. Keep building. Keep learning.*
+<img src="assets/animations/divider.svg" width="100%" alt="">
 
-<img src="assets/cartoniq-footer.svg" alt="CartonIQ footer" width="100%">
+<img src="assets/branding/section-connect.svg" width="100%" alt="Connect with CartonIQ">
 
-<sub>© 2026 CARTONIQ · MOHD ARSH · BUILDING IDEAS INTO APPS.</sub>
+<div align="center">
+
+<a href="https://cartoniq.runs-at.dev/portfolio"><img src="assets/branding/connect-website.svg" width="70%" alt="Portfolio: cartoniq.runs-at.dev"></a><br>
+<a href="https://github.com/CartonIQ"><img src="assets/branding/connect-github.svg" width="70%" alt="GitHub: CartonIQ"></a><br>
+<a href="mailto:cartoniq.business@gmail.com"><img src="assets/branding/connect-email.svg" width="70%" alt="Email: cartoniq.business@gmail.com"></a>
+
+<br>
+
+<img src="assets/footer/footer.svg" width="100%" alt="CARTONIQ — Building ideas into apps.">
 
 </div>

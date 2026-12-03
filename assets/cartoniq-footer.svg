@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
-<defs><linearGradient id="r"><stop stop-color="#65000d"/><stop offset=".5" stop-color="#ff2638"/><stop offset="1" stop-color="#65000d"/></linearGradient></defs>
-<rect width="1200" height="110" rx="8" fill="#0b0b0d"/>
-<path d="M0 4H1200" stroke="url(#r)" stroke-width="3"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></path>
-<text x="600" y="58" text-anchor="middle" fill="#f4f4f5" font-family="Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="8">CARTONIQ</text>
-<text x="600" y="84" text-anchor="middle" fill="#ff3949" font-family="Arial,sans-serif" font-size="11" letter-spacing="5">BUILDING IDEAS INTO APPS</text>
-</svg>
