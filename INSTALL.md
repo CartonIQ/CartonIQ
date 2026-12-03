@@ -31,7 +31,7 @@ Use a GitHub personal access token as the password when Git asks.
 
 ## Notes
 
-- **Activity section** uses public third-party services (github-readme-stats, streak-stats, activity-graph, profile-trophy). They are shared and occasionally slow or rate-limited. If one image breaks, delete that line from `README.md`.
+- **Activity section:** the streak card and contribution graph use public services (streak-stats, ghchart). `repo-snapshot.svg` is static; edit its numbers when your repos change.
 - **SenseGuide and CorruGO** have no public repository, so their cards say so and link to your repository list. Edit `PROJECTS` cards in `README.md` if you publish them.
 - **PDF Atelier** links to the `PDF-Studio` repository, which is its current GitHub name.
 - **Companion site:** open `companion-site/index.html` in a browser, or host the folder on any static host (for example a separate repository with GitHub Pages).

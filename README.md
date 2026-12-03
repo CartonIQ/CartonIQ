@@ -187,18 +187,13 @@ I build practical applications, developer utilities, offline AI experiments and 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=CartonIQ&show_icons=true&rank_icon=github&ring_color=FF2638&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CartonIQ&layout=compact&langs_count=8&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="Most used languages">
+<img src="assets/technology/repo-snapshot.svg" width="100%" alt="30 public repositories, mostly Kotlin">
 
 <img src="https://streak-stats.demolab.com?user=CartonIQ&hide_border=true&background=101014&ring=FF2638&fire=FF2638&currStreakLabel=FF2638&sideLabels=C9CCD3&currStreakNum=F4F4F6&sideNums=F4F4F6&dates=6B6E76" width="98%" alt="Contribution streak">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CartonIQ&bg_color=050505&color=C9CCD3&line=FF2638&point=F4F4F6&area=true&area_color=FF2638&hide_border=true&title_color=FF2638" width="100%" alt="Contribution graph">
+<img src="https://ghchart.rshah.org/FF2638/CartonIQ" width="100%" alt="Contribution graph">
 
-<a href="https://github.com/CartonIQ/ArshX"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=ArshX&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="ArshX"></a><a href="https://github.com/CartonIQ/ARSHX-Workstation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=ARSHX-Workstation&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="ARSHX-Workstation"></a><a href="https://github.com/CartonIQ/StealthText"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=StealthText&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="StealthText"></a><a href="https://github.com/CartonIQ/NetMapper"><img src="https://github-readme-stats.vercel.app/api/pin/?username=CartonIQ&repo=NetMapper&hide_border=true&bg_color=101014&title_color=FF2638&text_color=F4F4F6&icon_color=FF2638" width="49%" alt="NetMapper"></a>
-
-<img src="https://github-profile-trophy.vercel.app/?username=CartonIQ&theme=darkhub&no-frame=true&no-bg=true&row=1&margin-w=10" width="100%" alt="GitHub trophies">
-
-<sub>Live data from public third-party services. Nothing here is hand-written or estimated.</sub>
+<sub>Streak and contribution graph are live from public services. The repository snapshot reflects public repos on 3 Dec 2026.</sub>
 
 </div>
 
